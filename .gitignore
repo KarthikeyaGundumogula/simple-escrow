@@ -1,0 +1,41 @@
+# Anchor (Solana) .gitignore template
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript / build outputs
+dist/
+build/
+
+# Rust / Cargo / Anchor build artifacts
+/target/
+/programs/*/target/
+/target/deploy/
+/target/idl/
+
+# Native artifacts
+*.so
+*.d
+*.dSYM
+
+# Keypairs / secrets / env
+*.keypair
+*.json.keypair
+.env
+.env.local
+secrets.json
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
