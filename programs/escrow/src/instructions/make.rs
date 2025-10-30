@@ -58,14 +58,6 @@ impl<'info> Make<'info> {
     }
 
     pub fn deposit(&mut self, deposit_amount: u64) -> Result<()> {
-        // let cpi_accounts = Transfer {
-        //     from: self.maker.to_account_info(),
-        //     to: self.vault.to_account_info(),
-        // };
-        // let cpi_program = self.system_program.to_account_info();
-        // let cpi_ctx = CpiContext::new(cpi_program, cpi_accounts);
-        // transfer(cpi_ctx,deposit_amount)
-
         let transfer_accounts = TransferChecked{
           from: self.maker_ata_a.to_account_info(),
           mint:self.mint_a.to_account_info(),
