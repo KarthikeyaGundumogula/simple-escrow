@@ -1,4 +1,5 @@
 # Anchor (Solana) .gitignore template
+test-ledger/
 
 # OS
 .DS_Store
