@@ -24,6 +24,15 @@ pub mod escrow {
             .init_escrow(seed, receiving_amount, &ctx.bumps)?;
         ctx.accounts.deposit(deposit_amount)
     }
+
+    pub fn take(ctx: Context<Take>) -> Result<()> {
+        ctx.accounts.deposit()?;
+        ctx.accounts.withdraw_and_close_vault()
+    }
+
+    pub fn refund_and_close(ctx: Context<Refund>) -> Result<()> {
+        ctx.accounts.refund_and_close()
+    }
 }
 
 #[derive(Accounts)]
